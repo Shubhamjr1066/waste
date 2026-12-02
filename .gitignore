@@ -1,0 +1,14 @@
+# Virtual environment (each person creates their own)
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Generated reports (created when the app runs)
+reports/*.txt
+
+# OS files
+.DS_Store
+.idea/
